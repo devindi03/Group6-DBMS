@@ -1,0 +1,101 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.form-header h1 {
+    margin: 0;
+    color: #333;
+}
+
+.form-header p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.tab-select {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.tab-select button {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #00a86b;
+    background: #fff;
+    color: #00a86b;
+    cursor: pointer;
+}
+
+.tab-select .active {
+    background: #00a86b;
+    color: #fff;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.checkbox {
+    text-align: left;
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.checkbox a {
+    color: #0072ff;
+    text-decoration: none;
+}
+
+.forgot {
+    float: right;
+    font-size: 14px;
+}
+
+.btn {
+    background: #00a86b;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn:hover {
+    background: #008f5a;
+}
+
+.switch-page {
+    margin: 20px 0 10px;
+}
+
+.switch-page a {
+    color: #0072ff;
+    text-decoration: none;
+}
+
+small {
+    display: block;
+    font-size: 12px;
+    color: #777;
+}
